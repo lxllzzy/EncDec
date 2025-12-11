@@ -1,0 +1,42 @@
+[
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/Codec.cpp.o -c /home/muchen/item/jiaMi/jiami/src/Codec.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/Codec.cpp"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/CodecFactory.cpp.o -c /home/muchen/item/jiaMi/jiami/src/CodecFactory.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/CodecFactory.cpp"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/Request.cpp.o -c /home/muchen/item/jiaMi/jiami/src/Request.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/Request.cpp"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/RequestFactory.cpp.o -c /home/muchen/item/jiaMi/jiami/src/RequestFactory.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/RequestFactory.cpp"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/Response.cpp.o -c /home/muchen/item/jiaMi/jiami/src/Response.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/Response.cpp"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/ResponseFactory.cpp.o -c /home/muchen/item/jiaMi/jiami/src/ResponseFactory.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/ResponseFactory.cpp"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/msg.pb.cc.o -c /home/muchen/item/jiaMi/jiami/src/msg.pb.cc",
+  "file": "/home/muchen/item/jiaMi/jiami/src/msg.pb.cc"
+},
+{
+  "directory": "/home/muchen/item/jiaMi/jiami/build/src",
+  "command": "/usr/bin/c++  -I/home/muchen/item/jiaMi/jiami/include  -o CMakeFiles/test.dir/test.cpp.o -c /home/muchen/item/jiaMi/jiami/src/test.cpp",
+  "file": "/home/muchen/item/jiaMi/jiami/src/test.cpp"
+}
+]
